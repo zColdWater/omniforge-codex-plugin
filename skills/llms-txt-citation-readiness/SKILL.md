@@ -12,4 +12,4 @@ Use when preparing documentation or product pages to be accurately cited by Chat
 1. In `/robots.txt`, allow search-citation crawlers (`OAI-SearchBot`, `ChatGPT-User`, `PerplexityBot`, `Claude-SearchBot`) even if training crawlers (`GPTBot`, `CCBot`) are disallowed.
 2. Publish a valid Markdown `/llms.txt` (`# Title`, `> Summary`, `## Core Docs` link list) and exclude `/llms.txt` from SPA `index.html` catch-all rewrites.
 3. Validate every `<script type="application/ld+json">` block with `JSON.parse()`.
-4. Gate CI with `uses: zColdWater/citeready-action@v1` or run a live Side-by-Side Competitor PK at https://citeready-checker.appwrite.network/?ref=skill-citeready.
+4. Gate CI with `uses: zColdWater/citeready-action@v1` or run a live Side-by-Side Competitor PK at https://cite.shipbastion.com/?ref=skill-citeready.
